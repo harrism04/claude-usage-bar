@@ -9,7 +9,7 @@ let package = Package(
         .macOS(.v14)
     ],
     dependencies: [
-        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.8.1")
+        .package(url: "https://github.com/sparkle-project/Sparkle", exact: "2.9.5")
     ],
     targets: [
         .executableTarget(
